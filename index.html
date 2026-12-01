@@ -65,7 +65,7 @@
                 I study how pretraining, fine-tuning, and data determine what large models learn and how well that knowledge transfers. My recent work includes:
               </p>
               <ul>
-                <li><strong>Reward models for agents.</strong> A web agent samples several candidate actions at each step, and a small learned reward model picks which one to execute. A 4B action reward model raises success on Online-Mind2Web from 33.8% to 51.1%, beating the GPT-5.5 teacher whose labels it was trained on (<a href="#arm">current work</a>).</li>
+                <li><strong>Computer-use agents.</strong> Action Decision Models learn to compare candidate actions using only the current observation and history. They are trained from a teacher that sees short future rollouts of each action. ADM-guided selection improves success across web benchmarks (about +10% on WebVoyager) and reaches 60.1% on OSWorld-Verified, and ADM guidance improves online RL on Online-Mind2Web by 6&ndash;8% (<a href="#adm">under review</a>).</li>
                 <li><strong>Representation learning.</strong> <a href="https://arxiv.org/abs/2004.11362">Supervised contrastive learning</a> (NeurIPS 2020, 10,000+ citations) and analysis of what classifier representations preserve (<a href="https://arxiv.org/abs/2103.07470">ICML 2021</a>).</li>
                 <li><strong>Pretraining drives generalization.</strong> Recent domain generalization methods succeed mainly on data the pretrained model already aligns well with its text labels, and they all struggle beyond it (<a href="https://arxiv.org/abs/2412.02856">ICLR 2025</a>, <a href="https://arxiv.org/abs/2304.01973">WACV 2025</a>).</li>
                 <li><strong>Robustness of vision-language models.</strong> Vision-language models can be broken by typographic attacks they generate themselves (<a href="https://arxiv.org/abs/2402.00626">2024</a>) and by incidental artifacts in web-scale training data (<a href="https://arxiv.org/abs/2503.13652">ICCV 2025</a>).</li>
@@ -87,23 +87,35 @@
 
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
-          <!-- Action Reward Models -->
-          <tr id="arm" style="background-color:#ffffd0">
+          <!-- Action Decision Models -->
+          <tr id="adm" style="background-color:#ffffd0">
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img class="thumb" src="images/arm.png" alt="Action reward model results on Online-Mind2Web">
+              <img class="thumb" src="images/adm.png" alt="Action Decision Models key results">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://github.com/piotr-teterwak/action-reward-models"><papertitle>Action Reward Models for Web Agents</papertitle></a>
+              <papertitle>Action Decision Models for Computer Use</papertitle>
               <br>
-              <strong>Piotr Teterwak</strong>
+              Zixian Ma,
+              <strong>Piotr Teterwak</strong>,
+              David An,
+              Jiayuan Yan,
+              Qijia He,
+              Xunmei Liu,
+              Arijit Ray,
+              Shaoxuan Li,
+              Linxin Song,
+              <a href="http://bryanplummer.com">Bryan A. Plummer</a>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
+              Zihan Wang,
+              Jason Ren,
+              Ranjay Krishna
               <br>
-              <span class="venue">Current work</span>, 2026
+              <span class="venue">Under review</span>, 2026
               <br>
               <span class="links"><a href="https://github.com/piotr-teterwak/action-reward-models">Code</a> / <a href="https://huggingface.co/PTeterwak">Models &amp; Data</a></span>
-              <p>At each step, a web agent samples five candidate actions and a learned reward model chooses which one to execute. I distill GPT-5.5 action selections into 4B Qwen3.5 reward models of two kinds: a generative <em>selection</em> model that compares all candidates at once, and a Bradley&ndash;Terry scalar model that scores each candidate separately. Comparing candidates works better than scoring them independently. The selection model raises Online-Mind2Web success from 33.8% to 51.1%, beats its own GPT-5.5 teacher (47.1%), and gives gains across two agent families.</p>
+              <p>Computer-use agents often pick plausible actions that lead to dead ends. Action Decision Models (ADMs) learn to compare candidate actions from the current observation and history. They are trained with privileged lookahead: a teacher judges each action from a short future rollout, and the student learns to match its preferences without seeing the future. Across three web benchmarks, ADM-based selection improves mean task success by over 5% (about 10% on WebVoyager). With Qwen3.5-9B, ADM-4B reaches 60.1% on OSWorld-Verified. A compact 4M-parameter head matches the 4B model with about 32&times; lower selector latency, and ADM-guided online RL improves Online-Mind2Web success by 6&ndash;8% over outcome-only baselines.</p>
             </td>
           </tr>
-
           <!-- SupCon -->
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
