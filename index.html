@@ -65,7 +65,7 @@
                 I study how pretraining, fine-tuning, and data determine what large models learn and how well that knowledge transfers. My recent work includes:
               </p>
               <ul>
-                <li><strong>Computer-use agents.</strong> Action Decision Models learn to compare candidate actions using only the current observation and history. They are trained from a teacher that sees short future rollouts of each action. ADM-guided selection improves success across web benchmarks (about +10% on WebVoyager) and reaches 60.1% on OSWorld-Verified, and ADM guidance improves online RL on Online-Mind2Web by 6&ndash;8% (<a href="#adm">under review</a>).</li>
+                <li><strong>Computer-use agents.</strong> Action Decision Models learn to compare candidate actions using only the current observation and history. They are trained from a teacher that sees short future rollouts of each action. ADM-guided selection improves success across web benchmarks (about +10% on WebVoyager) and reaches 60.1% on OSWorld-Verified, and ADM guidance improves online RL on Online-Mind2Web by 6&ndash;8% (external collaboration with the University of Washington; <a href="#adm">under review</a>).</li>
                 <li><strong>Representation learning.</strong> <a href="https://arxiv.org/abs/2004.11362">Supervised contrastive learning</a> (NeurIPS 2020, 10,000+ citations) and analysis of what classifier representations preserve (<a href="https://arxiv.org/abs/2103.07470">ICML 2021</a>).</li>
                 <li><strong>Pretraining drives generalization.</strong> Recent domain generalization methods succeed mainly on data the pretrained model already aligns well with its text labels, and they all struggle beyond it (<a href="https://arxiv.org/abs/2412.02856">ICLR 2025</a>, <a href="https://arxiv.org/abs/2304.01973">WACV 2025</a>).</li>
                 <li><strong>Robustness of vision-language models.</strong> Vision-language models can be broken by typographic attacks they generate themselves (<a href="https://arxiv.org/abs/2402.00626">2024</a>) and by incidental artifacts in web-scale training data (<a href="https://arxiv.org/abs/2503.13652">ICCV 2025</a>).</li>
@@ -110,7 +110,7 @@
               Jason Ren,
               Ranjay Krishna
               <br>
-              <span class="venue">Under review</span>, 2026
+              <span class="venue">Under review</span>, 2026 &nbsp;&middot;&nbsp; Work done as an external collaborator with the <a href="https://raivn.cs.washington.edu/">University of Washington</a>
               <br>
               <span class="links"><a href="https://github.com/piotr-teterwak/action-reward-models">Code</a> / <a href="https://huggingface.co/PTeterwak">Models &amp; Data</a></span>
               <p>Computer-use agents often pick plausible actions that lead to dead ends. Action Decision Models (ADMs) learn to compare candidate actions from the current observation and history. They are trained with privileged lookahead: a teacher judges each action from a short future rollout, and the student learns to match its preferences without seeing the future. Across three web benchmarks, ADM-based selection improves mean task success by over 5% (about 10% on WebVoyager). With Qwen3.5-9B, ADM-4B reaches 60.1% on OSWorld-Verified. A compact 4M-parameter head matches the 4B model with about 32&times; lower selector latency, and ADM-guided online RL improves Online-Mind2Web success by 6&ndash;8% over outcome-only baselines.</p>
