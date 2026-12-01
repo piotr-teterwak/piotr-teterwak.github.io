@@ -1,0 +1,443 @@
+<!DOCTYPE HTML>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Piotr Teterwak</title>
+
+  <meta name="author" content="Piotr Teterwak">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+
+<body>
+  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <tr style="padding:0px">
+      <td style="padding:0px">
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr style="padding:0px">
+            <td style="padding:2.5%;width:63%;vertical-align:middle">
+              <p style="text-align:center">
+                <name>Piotr Teterwak</name>
+              </p>
+              <p>I am a  Ph.D. student at Boston University and am very lucky to be co-advised by Professor <a href="https://ai.bu.edu/ksaenko.html">Kate Saenko</a> and Professor <a href="http://bryanplummer.com">Bryan Plummer</a>. Prior to my Ph.D., I was an AI Resident on the Perception Team at Google Research, where I spent two amazing years working with <a href="https://dilipkay.wordpress.com/">Dr. Dilip Krishnan</a>, <a href="https://people.csail.mit.edu/celiu/">Dr. Ce Liu</a>, <a href="https://www.cs.colorado.edu/~mozer/">Professor Mike Mozer</a>, and many others.  Prior to that, I spent time on the ML team at Apple, and worked at a startup called Turi. During my Ph.D., I have also interned at Meta, most recently at Meta Superintelligence Labs on the <strong>Segment Anything</strong> team. I got my Bachelor's degree in Computer Science from Dartmouth College.
+              </p>
+              <p style="text-align:center">
+                <a href="mailto:piotrt@bu.edu">Email</a> &nbsp/&nbsp
+                <a href="data/CV_Piotr.pdf">CV</a> &nbsp/&nbsp
+                <a href="https://scholar.google.com/citations?hl=en&user=lUkd1AMAAAAJ">Google Scholar</a> &nbsp/&nbsp
+                <a href="https://twitter.com/piotrteterwak">Twitter</a>
+              </p>
+            </td>
+            <td style="padding:2.5%;width:40%;max-width:40%">
+              <a href="images/PiotrTeterwak.jpg"><img style="width:100%;max-width:100%" alt="profile photo" src="images/PiotrTeterwak.jpg" class="hoverZoomLink"></a>
+            </td>
+          </tr>
+        </tbody></table>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+            <td style="padding:20px;width:100%;vertical-align:middle">
+              <heading>Research</heading>
+              <p>
+                I'm broadly interested in machine learning and computer vision, and am particularly interested in learning compact but semantically rich representations of our world. To me, this can mean finding better/cheaper/faster ways of training representations which generalize well to new distributions.
+              </p>
+            </td>
+          </tr>
+        </tbody></table>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img src='images/oplora.png' width="160">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2412.10362">
+                <papertitle>OP-LoRA: The Blessing of Dimensionality</papertitle>
+              </a>
+              <br>
+              <strong>Piotr Teterwak</strong>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
+              <a href="http://bryanplummer.com">Bryan A. Plummer</a>,
+              <a href="https://sites.google.com/site/sernam">Ser-Nam Lim</a>
+              <br>
+              <br>
+              <em>Workshop on Efficient Deep Learning for Computer Vision, CVPR</em>, 2026
+              <p></p>
+              <p> OP-LoRA improves low-rank adapter fine-tuning by using a small temporary MLP to predict the adapter weights during training, yielding better optimization without any added inference cost.
+              </p>
+            </td>
+          </tr>
+            <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img src='images/pretrain.png' width="160">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2412.02856">
+                <papertitle>Is Large-scale Pretraining the Secret to Good Domain Generalization?</papertitle>
+              </a>
+              <br>
+              <strong>Piotr Teterwak</strong>,
+              <a href="https://cs-people.bu.edu/keisaito/">Kuniaki Saito</a>,
+              <a href="https://sites.google.com/view/theo-t">Theodoros Tsiligkaridis</a>,
+              <a href="http://bryanplummer.com">Bryan A. Plummer</a>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>
+              <br>
+              <br>
+              <em>ICLR</em>, 2025
+              <br>
+              <p></p>
+              <p> We ask whether gains in domain generalization come from better methods or just stronger pretrained models, and propose the Alignment Hypothesis: downstream performance is high if and only if image and class-label-text embeddings are well aligned&mdash;current methods still struggle on data far from the pretraining distribution.
+              </p>
+            </td>
+          </tr>
+            <tr onmouseout="clamp_stop()" onmouseover="clamp_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='clamp_image' style="opacity:0">
+                  <img src='images/clamp_after.png' width="160"></div>
+                <img src='images/clamp_before.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function clamp_start() {
+                  document.getElementById('clamp_image').style.opacity = "1";
+                }
+                function clamp_stop() {
+                  document.getElementById('clamp_image').style.opacity = "0";
+                }
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2312.01629">
+                <papertitle>CLAMP: Contrastive LAnguage Model Prompt-tuning</papertitle>
+              </a>
+              <br>
+              <strong>Piotr Teterwak</strong>,
+              <a href="https://sunxm2357.github.io/">Ximeng Sun</a>,
+              <a href="http://bryanplummer.com">Bryan A. Plummer</a>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
+              <a href="https://sites.google.com/site/sernam">Ser-Nam Lim</a>
+              <br>
+              <br>
+              <em>arXiv</em>, 2023
+              <br>
+              <p></p>
+              <p> We adapt large language models for image classification by fine-tuning them with the same contrastive image-caption objective as CLIP, achieving strong classification accuracy.
+              </p>
+            </td>
+          </tr>
+            <tr onmouseout="ermpp_stop()" onmouseover="ermpp_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='ermpp_image' style="opacity:0">
+                  <img src='images/erm_plus_plus_after.png' width="160"></div>
+                <img src='images/erm_plus_plus_before.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function ermpp_start() {
+                  document.getElementById('ermpp_image').style.opacity = "1";
+                }
+                function ermpp_stop() {
+                  document.getElementById('ermpp_image').style.opacity = "0";
+                }
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2304.01973">
+                <papertitle>ERM++: An Improved Baseline for Domain Generalization</papertitle>
+              </a>
+              <br>
+              <strong>Piotr Teterwak</strong>,
+              <a href="https://cs-people.bu.edu/keisaito/">Kuniaki Saito</a>,
+              <a href="https://sites.google.com/view/theo-t">Theodoros Tsiligkaridis</a>,
+              <a href="http://bryanplummer.com">Bryan A. Plummer</a>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>
+              <br>
+              <br>
+              <em>WACV</em>, 2025
+              <br>
+              <p></p>
+              <p> A stronger baseline for domain generalization that shows plain Empirical Risk Minimization, with careful attention to data utilization, initialization, and regularization, outperforms many specialized methods without added complexity.
+              </p>
+            </td>
+          </tr>
+            <tr onmouseout="snd_stop()" onmouseover="snd_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='snd_image'>
+                  <img src='images/snd_after.png' width="160"></div>
+                <img src='images/snd_before.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function visda_start() {
+                  document.getElementById('snd_image').style.opacity = "1";
+                }
+
+                function visda_stop() {
+                  document.getElementById('snd_image').style.opacity = "0";
+                }
+                dualrefl_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+
+              <a href="https://arxiv.org/pdf/2108.10860.pdf">
+                <papertitle>Tune it the Right Way: Unsupervised Validation of Domain Adaptation via Soft Neighborhood Density</papertitle>
+              </a>
+              <br>
+              <a href="https://cs-people.bu.edu/keisaito/">Kuniaki Saito</a>,
+              <a href="https://cs-people.bu.edu/donhk/">Donghyun Kim</a>,
+              <strong>Piotr Teterwak</strong>,
+              <a href="https://www.cs.bu.edu/fac/sclaroff/">Stan Sclaroff</a>,
+              <a href="https://people.eecs.berkeley.edu/~trevor/">Trevor Darrell</a>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>
+              <br>
+			  <br>
+              <em>ICCV</em>, 2021
+              <br>
+              <p></p>
+              <p> How to determine what hyperparameters to use for unsupervised domain adaptation, without cheating.
+              </p>
+            </td>
+          </tr>
+            <tr onmouseout="visda_stop()" onmouseover="visda_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='visda_image'>
+                  <img src='images/visda_after.png' width="160"></div>
+                <img src='images/visda_before.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function visda_start() {
+                  document.getElementById('visda_image').style.opacity = "1";
+                }
+
+                function visda_stop() {
+                  document.getElementById('visda_image').style.opacity = "0";
+                }
+                dualrefl_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+
+              <a href="https://arxiv.org/pdf/2107.11011.pdf">
+                <papertitle>VisDA-2021 Competition: Universal Domain Adaptation to Improve Performance on Out-of-Distribution Data</papertitle>
+              </a>
+              <br>
+
+              <a href="https://dbash.github.io">Dina Bashkirova*</a>,
+              <a href="https://people.eecs.berkeley.edu/~hendrycks/">Dan Hendrycks*</a>,
+              <a href="https://cs-people.bu.edu/donhk/">Donghyun Kim*</a>,
+              <a href="https://samarth4149.github.io/">Samarth Mishra*</a>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko*</a>,
+              <a href="https://cs-people.bu.edu/keisaito/">Kuniaki Saito*</a>,
+              <strong>Piotr Teterwak* (equal contribution)</strong>,
+              <a href="https://cs-people.bu.edu/usmn/">Ben Usman*</a>
+              <br>
+			  <br>
+              <em>NeurIPS Competition Track</em>, 2021
+              <br>
+              <p></p>
+              <p> This challenge tests how well models can (1) adapt to several distribution shifts and (2) detect unknown unknowns.
+              </p>
+            </td>
+          </tr>
+		  <tr onmouseout="looking_glass_stop()" onmouseover="looking_glass_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='looking_glass_image'>
+                  <img src='images/looking_glass_after.png' width="160"></div>
+                <img src='images/looking_glass_before.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function looking_glass_start() {
+                  document.getElementById('looking_glass_image').style.opacity = "1";
+                }
+
+                function looking_glass_stop() {
+                  document.getElementById('looking_glass_image').style.opacity = "0";
+                }
+                dualrefl_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+
+              <a href="http://proceedings.mlr.press/v139/teterwak21a.html">
+                <papertitle>Understanding Invariance via Feedforward Inversion of Discriminatively Trained Classifiers</papertitle>
+              </a>
+              <br>
+              <strong>Piotr Teterwak</strong>,
+              <a href="https://pluskid.org">Chiyuan Zhang</a>,
+              <a href="https://dilipkay.wordpress.com">Dilip Krishnan</a>,
+              <a href="https://home.cs.colorado.edu/~mozer/index.php">Michael C. Mozer</a>
+              <br>
+			  <br>
+              <em>ICML</em>, 2021
+              <br>
+              <p></p>
+              <p> Understanding what information is preserved in classifier logits by training GAN-based inversion model. Surprisingly, we can reconstruct images well, though it depends on architecture and optimization procedure.
+              </p>
+            </td>
+          </tr>
+           <tr onmouseout="oco_stop()" onmouseover="oco_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='oconet_image'>
+                  <img src='images/oconet_before.png' width="160"></div>
+                <img src='images/oconet_after.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function oco_start() {
+                  document.getElementById('oconet_image').style.opacity = "0";
+                }
+
+                function oco_stop() {
+                  document.getElementById('oconet_image').style.opacity = "1";
+                }
+                dualrefl_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+
+              <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Bowen_OCONet_Image_Extrapolation_by_Object_Completion_CVPR_2021_paper.pdf">
+                <papertitle>OCONet: Image Extrapolation by Object Completion</papertitle>
+              </a>
+              <br>
+              <a href="https://www.semanticscholar.org/author/Richard-Strong-Bowen/2054616000">Richard Strong Bowen</a>,
+              <a href="https://scholar.google.com/citations?user=eZQNcvcAAAAJ&hl=en">Huiwen Chang</a>,
+              <a href="https://people.csail.mit.edu/celiu/">Charles Herrmann</a>,
+              <strong>Piotr Teterwak</strong>,
+              <a href="http://www.cs.cornell.edu/rdz/">Ramin Zabih</a>
+              <br>
+			  <br>
+              <em>CVPR</em>, 2021
+              <br>
+              <p></p>
+              <p> Improving image extrapolation for objects.
+              </p>
+            </td>
+          </tr>
+          <tr onmouseout="supcon_stop()" onmouseover="supcon_start()">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <div class="one">
+                <div class="two" id='supcon_image'>
+                  <img src='images/supcon.png' width="160"></div>
+                <img src='images/supcon.png' width="160">
+              </div>
+              <script type="text/javascript">
+                function dualrefl_start() {
+                  document.getElementById('supcon_image').style.opacity = "1";
+                }
+
+                function dualrefl_stop() {
+                  document.getElementById('supcon_image').style.opacity = "0";
+                }
+                dualrefl_stop()
+              </script>
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+
+              <a href="https://arxiv.org/abs/2004.11362">
+                <papertitle>Supervised Contrastive Learning</papertitle>
+              </a>
+              <br>
+              <a href="http://prannay.com">Prannay Khosla*</a>,
+              <strong>Piotr Teterwak* (equal contribution)</strong>,
+              <a href="https://www.cs.cornell.edu/~chenwang/">Chen Wang</a>,
+              <a href="https://research.google/people/AaronSarna/">Aaron Sarna</a>,
+              <a href="https://people.csail.mit.edu/yonglong/">Yonglong Tian</a>,
+              <a href="https://web.mit.edu/phillipi/">Phillip Isola</a>,
+              <a href="https://scholar.google.com/citations?user=qkIj2pMAAAAJ">Aaron Maschinot</a>,
+              <a href="https://people.csail.mit.edu/celiu/">Ce Liu</a>,
+              <a href="https://dilipkay.wordpress.com">Dilip Krishnan</a>
+              <br>
+              <em>NeurIPS</em>, 2020. <strong>8000+ citations.</strong>
+              <br>
+              <a href="https://arxiv.org/abs/2004.11362">arXiv</a>
+              <p></p>
+              <p> A new loss function to train supervised deep networks, based on contrastive learning. Our new loss performs significantly better than cross-entropy across a range of architectures and data augmentations.
+              </p>
+            </td>
+          </tr>
+          <tr onmouseout="boundless_stop()" onmouseover="boundless_start()">
+           <td style="padding:20px;width:25%;vertical-align:middle">
+             <div class="one">
+               <div class="two" id='boundless_image'>
+                 <img src='images/boundless_before.png' width="160" height="160"></div>
+               <img src='images/boundless_after.png' width="160" height="160">
+             </div>
+             <script type="text/javascript">
+               function boundless_start() {
+                 document.getElementById('boundless_image').style.opacity = "0";
+               }
+
+               function boundless_stop() {
+                 document.getElementById('boundless_image').style.opacity = "1";
+               }
+               dualrefl_stop()
+             </script>
+           </td>
+           <td style="padding:20px;width:75%;vertical-align:middle">
+             <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Teterwak_Boundless_Generative_Adversarial_Networks_for_Image_Extension_ICCV_2019_paper.pdf">
+               <papertitle>Boundless:Generative Adverserial Networks for Image Extension</papertitle>
+             </a>
+             <br>
+             <strong>Piotr Teterwak</strong>,
+             <a href="https://research.google/people/AaronSarna/">Aaron Sarna</a>,
+             <a href="https://dilipkay.wordpress.com">Dilip Krishnan</a>,
+             <a href="https://scholar.google.com/citations?user=qkIj2pMAAAAJ">Aaron Maschinot</a>,
+             <a href="https://davidbelanger.github.io/">David Belanger</a>,
+             <a href="https://people.csail.mit.edu/celiu/">Ce Liu</a>,
+             <a href="https://billf.mit.edu/">William T. Freeman</a>
+             <br>
+             <br>
+             <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Teterwak_Boundless_Generative_Adversarial_Networks_for_Image_Extension_ICCV_2019_paper.pdf">ICCV 2019</a>
+            <br>
+            <a href="https://sites.google.com/view/boundless-iccv/home">Project Page</a>
+            <br>
+            <a href="https://www.tensorflow.org/hub/tutorials/boundless">Pretrained Models and Tutorial</a>
+             <p></p>
+             <p> We adapt GAN's for the image extrapolation problem, and use a novel feature conditioning to improve results.
+             </p>
+          </td>
+          </tr>
+        </tbody></table>
+
+         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+            <td style="padding:20px;width:100%;vertical-align:middle">
+              <heading>Coursework</heading>
+              <p>
+              <a href=pages/cs585.html>CS 585 - Image and Video Computing</a>
+              </p>
+            </td>
+          </tr>
+        </tbody></table>
+
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+            <td style="padding:20px;width:100%;vertical-align:middle">
+              <heading>Awards</heading>
+              <p>
+              NSF GRFP Honorable Mention
+              </p>
+              <p>
+              Dean's Fellowship
+              </p>
+
+            </td>
+          </tr>
+        </tbody></table>
+
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr>
+            <td style="padding:0px">
+              <br>
+              <p style="text-align:right;font-size:small;">
+                Template from Jon Barron's really cool <a href="https://jonbarron.info/">website</a>,
+              </p>
+            </td>
+          </tr>
+        </tbody></table>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>
