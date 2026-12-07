@@ -115,28 +115,44 @@
               <p>Computer-use agents often pick plausible actions that lead to dead ends. Action Decision Models (ADMs) learn to compare candidate actions from the current observation and history. They are trained with privileged lookahead: a teacher judges each action from a short future rollout, and the student learns to match its preferences without seeing the future. Across three web benchmarks, ADM-based selection improves mean task success by over 5% (about 10% on WebVoyager). With Qwen3.5-9B, ADM-4B reaches 60.1% on OSWorld-Verified. A compact 4M-parameter head matches the 4B model with about 32&times; lower selector latency, and ADM-guided online RL improves Online-Mind2Web success by 6&ndash;8% over outcome-only baselines.</p>
             </td>
           </tr>
-          <!-- SupCon -->
+
+          <!-- OP-LoRA -->
           <tr style="background-color:#ffffd0">
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img class="thumb" src="images/supcon.png" alt="Supervised Contrastive Learning">
+              <img class="thumb" src="images/oplora.png" alt="OP-LoRA">
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2004.11362"><papertitle>Supervised Contrastive Learning</papertitle></a>
+              <a href="https://arxiv.org/abs/2412.10362"><papertitle>OP-LoRA: The Blessing of Dimensionality with Overparameterized Low-Rank Adaptation</papertitle></a>
               <br>
-              <a href="http://prannay.com">Prannay Khosla*</a>,
-              <strong>Piotr Teterwak*</strong>,
-              <a href="https://www.cs.cornell.edu/~chenwang/">Chen Wang</a>,
-              <a href="https://research.google/people/AaronSarna/">Aaron Sarna</a>,
-              <a href="https://people.csail.mit.edu/yonglong/">Yonglong Tian</a>,
-              <a href="https://web.mit.edu/phillipi/">Phillip Isola</a>,
-              <a href="https://scholar.google.com/citations?user=qkIj2pMAAAAJ">Aaron Maschinot</a>,
-              <a href="https://people.csail.mit.edu/celiu/">Ce Liu</a>,
-              <a href="https://dilipkay.wordpress.com">Dilip Krishnan</a>
+              <strong>Piotr Teterwak</strong>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
+              <a href="http://bryanplummer.com">Bryan A. Plummer</a>,
+              <a href="https://sites.google.com/site/sernam">Ser-Nam Lim</a>
               <br>
-              <span class="venue">NeurIPS</span>, 2020 &nbsp;&middot;&nbsp; <span class="cites">10,000+ citations</span>
+              <span class="venue">Workshop on Efficient Deep Learning for Computer Vision, CVPR</span>, 2026
               <br>
-              <span class="links"><a href="https://proceedings.neurips.cc/paper/2020/hash/d89a66c7c80a29b1bdbab0f2a1a94af8-Abstract.html">Paper</a> / <a href="https://arxiv.org/abs/2004.11362">arXiv</a> / <a href="https://github.com/google-research/google-research/tree/master/supcon">Code</a></span>
-              <p>We extend contrastive learning to the fully supervised setting, using labels to pull together all samples of the same class. It beats cross-entropy on ImageNet across architectures and is more robust to corruptions and hyperparameter choices. It has become a standard loss for representation learning.</p>
+              <span class="links"><a href="https://openaccess.thecvf.com/content/CVPR2026W/ECV/html/Teterwak_OP-LoRA_The_Blessing_of_Dimensionality_with_Overparameterized_Low-Rank_Adaptation_CVPRW_2026_paper.html">Paper</a> / <a href="https://arxiv.org/abs/2412.10362">arXiv</a> / <a href="https://github.com/piotr-teterwak/OPLoRA">Code</a></span>
+              <p>We reparameterize LoRA adapters as the output of a small MLP during training. The extra parameters let optimization adaptively raise or lower the step size, which improves accuracy and reduces sensitivity to learning rate, with gains of up to 15 CMMD points over LoRA in image generation. The MLP is discarded after training, so inference cost is unchanged.</p>
+            </td>
+          </tr>
+
+          <!-- Web Artifact Attacks -->
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img class="thumb" src="images/web_artifact.png" alt="Web Artifact Attacks">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2503.13652"><papertitle>Web Artifact Attacks Disrupt Vision Language Models</papertitle></a>
+              <br>
+              Maan Qraitem,
+              <strong>Piotr Teterwak</strong>,
+              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
+              <a href="http://bryanplummer.com">Bryan A. Plummer</a>
+              <br>
+              <span class="venue">ICCV</span>, 2025
+              <br>
+              <span class="links"><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Qraitem_Web_Artifact_Attacks_Disrupt_Vision_Language_Models_ICCV_2025_paper.html">Paper</a> / <a href="https://arxiv.org/abs/2503.13652">arXiv</a> / <a href="https://github.com/mqraitem/Web-Artifact-Attacks">Code</a></span>
+              <p>Vision-language models (e.g. CLIP, LLaVA) trained on lightly curated web data learn spurious correlations with incidental text and graphical symbols such as logos. We frame finding these artifacts as a search problem. The resulting attacks reach up to 100% success and transfer to unseen models with up to 90% effectiveness, and we extend artifact-aware prompting as a defense.</p>
             </td>
           </tr>
 
@@ -161,43 +177,27 @@
             </td>
           </tr>
 
-          <!-- Web Artifact Attacks -->
+          <!-- ERM++ -->
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
-              <img class="thumb" src="images/web_artifact.png" alt="Web Artifact Attacks">
+              <div class="swap">
+                <img src="images/erm_plus_plus_before.png" alt="ERM++">
+                <img class="after" src="images/erm_plus_plus_after.png" alt="">
+              </div>
             </td>
             <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2503.13652"><papertitle>Web Artifact Attacks Disrupt Vision Language Models</papertitle></a>
+              <a href="https://arxiv.org/abs/2304.01973"><papertitle>ERM++: An Improved Baseline for Domain Generalization</papertitle></a>
               <br>
-              Maan Qraitem,
               <strong>Piotr Teterwak</strong>,
+              <a href="https://cs-people.bu.edu/keisaito/">Kuniaki Saito</a>,
+              <a href="https://sites.google.com/view/theo-t">Theodoros Tsiligkaridis</a>,
               <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
               <a href="http://bryanplummer.com">Bryan A. Plummer</a>
               <br>
-              <span class="venue">ICCV</span>, 2025
+              <span class="venue">WACV</span>, 2025
               <br>
-              <span class="links"><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Qraitem_Web_Artifact_Attacks_Disrupt_Vision_Language_Models_ICCV_2025_paper.html">Paper</a> / <a href="https://arxiv.org/abs/2503.13652">arXiv</a> / <a href="https://github.com/mqraitem/Web-Artifact-Attacks">Code</a></span>
-              <p>Vision-language models (e.g. CLIP, LLaVA) trained on lightly curated web data learn spurious correlations with incidental text and graphical symbols such as logos. We frame finding these artifacts as a search problem. The resulting attacks reach up to 100% success and transfer to unseen models with up to 90% effectiveness, and we extend artifact-aware prompting as a defense.</p>
-            </td>
-          </tr>
-
-          <!-- OP-LoRA -->
-          <tr style="background-color:#ffffd0">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img class="thumb" src="images/oplora.png" alt="OP-LoRA">
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2412.10362"><papertitle>OP-LoRA: The Blessing of Dimensionality with Overparameterized Low-Rank Adaptation</papertitle></a>
-              <br>
-              <strong>Piotr Teterwak</strong>,
-              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
-              <a href="http://bryanplummer.com">Bryan A. Plummer</a>,
-              <a href="https://sites.google.com/site/sernam">Ser-Nam Lim</a>
-              <br>
-              <span class="venue">Workshop on Efficient Deep Learning for Computer Vision, CVPR</span>, 2026
-              <br>
-              <span class="links"><a href="https://openaccess.thecvf.com/content/CVPR2026W/ECV/html/Teterwak_OP-LoRA_The_Blessing_of_Dimensionality_with_Overparameterized_Low-Rank_Adaptation_CVPRW_2026_paper.html">Paper</a> / <a href="https://arxiv.org/abs/2412.10362">arXiv</a> / <a href="https://github.com/piotr-teterwak/OPLoRA">Code</a></span>
-              <p>We reparameterize LoRA adapters as the output of a small MLP during training. The extra parameters let optimization adaptively raise or lower the step size, which improves accuracy and reduces sensitivity to learning rate, with gains of up to 15 CMMD points over LoRA in image generation. The MLP is discarded after training, so inference cost is unchanged.</p>
+              <span class="links"><a href="https://openaccess.thecvf.com/content/WACV2025/html/Teterwak_ERM_An_Improved_Baseline_for_Domain_Generalization_WACV_2025_paper.html">Paper</a> / <a href="https://arxiv.org/abs/2304.01973">arXiv</a> / <a href="https://github.com/piotr-teterwak/erm_plusplus">Code</a></span>
+              <p>With careful attention to data use, initialization, and regularization, plain empirical risk minimization outperforms many specialized domain generalization methods, without added complexity.</p>
             </td>
           </tr>
 
@@ -246,30 +246,6 @@
             </td>
           </tr>
 
-          <!-- ERM++ -->
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <div class="swap">
-                <img src="images/erm_plus_plus_before.png" alt="ERM++">
-                <img class="after" src="images/erm_plus_plus_after.png" alt="">
-              </div>
-            </td>
-            <td style="padding:20px;width:75%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2304.01973"><papertitle>ERM++: An Improved Baseline for Domain Generalization</papertitle></a>
-              <br>
-              <strong>Piotr Teterwak</strong>,
-              <a href="https://cs-people.bu.edu/keisaito/">Kuniaki Saito</a>,
-              <a href="https://sites.google.com/view/theo-t">Theodoros Tsiligkaridis</a>,
-              <a href="http://ai.bu.edu/ksaenko.html">Kate Saenko</a>,
-              <a href="http://bryanplummer.com">Bryan A. Plummer</a>
-              <br>
-              <span class="venue">WACV</span>, 2025
-              <br>
-              <span class="links"><a href="https://openaccess.thecvf.com/content/WACV2025/html/Teterwak_ERM_An_Improved_Baseline_for_Domain_Generalization_WACV_2025_paper.html">Paper</a> / <a href="https://arxiv.org/abs/2304.01973">arXiv</a> / <a href="https://github.com/piotr-teterwak/erm_plusplus">Code</a></span>
-              <p>With careful attention to data use, initialization, and regularization, plain empirical risk minimization outperforms many specialized domain generalization methods, without added complexity.</p>
-            </td>
-          </tr>
-
           <!-- ICML Invariance -->
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
@@ -290,6 +266,31 @@
               <br>
               <span class="links"><a href="https://proceedings.mlr.press/v139/teterwak21a.html">Paper</a> / <a href="https://arxiv.org/abs/2103.07470">arXiv</a></span>
               <p>We train a GAN to invert a classifier's logits back into images. Surprisingly much of the input can be reconstructed, which shows that classifier outputs keep far more information than the label. How much they keep depends on architecture and training procedure.</p>
+            </td>
+          </tr>
+
+          <!-- SupCon -->
+          <tr style="background-color:#ffffd0">
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img class="thumb" src="images/supcon.png" alt="Supervised Contrastive Learning">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2004.11362"><papertitle>Supervised Contrastive Learning</papertitle></a>
+              <br>
+              <a href="http://prannay.com">Prannay Khosla*</a>,
+              <strong>Piotr Teterwak*</strong>,
+              <a href="https://www.cs.cornell.edu/~chenwang/">Chen Wang</a>,
+              <a href="https://research.google/people/AaronSarna/">Aaron Sarna</a>,
+              <a href="https://people.csail.mit.edu/yonglong/">Yonglong Tian</a>,
+              <a href="https://web.mit.edu/phillipi/">Phillip Isola</a>,
+              <a href="https://scholar.google.com/citations?user=qkIj2pMAAAAJ">Aaron Maschinot</a>,
+              <a href="https://people.csail.mit.edu/celiu/">Ce Liu</a>,
+              <a href="https://dilipkay.wordpress.com">Dilip Krishnan</a>
+              <br>
+              <span class="venue">NeurIPS</span>, 2020 &nbsp;&middot;&nbsp; <span class="cites">10,000+ citations</span>
+              <br>
+              <span class="links"><a href="https://proceedings.neurips.cc/paper/2020/hash/d89a66c7c80a29b1bdbab0f2a1a94af8-Abstract.html">Paper</a> / <a href="https://arxiv.org/abs/2004.11362">arXiv</a> / <a href="https://github.com/google-research/google-research/tree/master/supcon">Code</a></span>
+              <p>We extend contrastive learning to the fully supervised setting, using labels to pull together all samples of the same class. It beats cross-entropy on ImageNet across architectures and is more robust to corruptions and hyperparameter choices. It has become a standard loss for representation learning.</p>
             </td>
           </tr>
 
